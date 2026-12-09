@@ -1,0 +1,185 @@
+* {
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  margin: 0;
+  background: #0f172a;
+  color: #e2e8f0;
+}
+
+header {
+  text-align: center;
+  padding: 20px;
+  background: #1e293b;
+}
+
+h1 {
+  margin: 0;
+  color: #38bdf8;
+}
+
+#menu {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  justify-content: center;
+  padding: 15px;
+  background: #111827;
+}
+
+.tab {
+  padding: 10px 14px;
+  border: none;
+  border-radius: 8px;
+  background: #334155;
+  color: white;
+  cursor: pointer;
+}
+
+.tab.active {
+  background: #0ea5e9;
+}
+
+main {
+  padding: 20px;
+}
+
+.panel {
+  display: none;
+  max-width: 1000px;
+  margin: auto;
+  background: #1e293b;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.panel.active {
+  display: block;
+}
+
+.controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+input {
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  min-width: 120px;
+}
+
+button {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 8px;
+  background: #0ea5e9;
+  color: white;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #0284c7;
+}
+
+.message {
+  min-height: 22px;
+  color: #facc15;
+}
+
+.row-view {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+}
+
+.node {
+  background: #22d3ee;
+  color: #0f172a;
+  padding: 12px 18px;
+  border-radius: 8px;
+  font-weight: bold;
+}
+
+.arrow {
+  color: #94a3b8;
+  font-size: 20px;
+}
+
+.stack-view {
+  display: flex;
+  flex-direction: column-reverse;
+  gap: 8px;
+  align-items: center;
+  min-height: 120px;
+}
+
+.matrix-view {
+  display: grid;
+  gap: 5px;
+  width: fit-content;
+}
+
+.cell {
+  width: 50px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #334155;
+  border-radius: 6px;
+}
+
+.cell.filled {
+  background: #22d3ee;
+  color: #0f172a;
+  font-weight: bold;
+}
+
+.tree-view {
+  min-height: 250px;
+  overflow: auto;
+}
+
+.tree-node {
+  display: inline-block;
+  padding: 8px 14px;
+  background: #22d3ee;
+  color: #0f172a;
+  border-radius: 50%;
+  font-weight: bold;
+  margin: 5px;
+}
+
+.tree-row {
+  text-align: center;
+}
+
+.hanoi-view {
+  display: flex;
+  justify-content: space-around;
+  gap: 20px;
+  min-height: 250px;
+}
+
+.peg {
+  width: 30%;
+  background: #334155;
+  border-radius: 8px;
+  padding: 10px;
+  display: flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  gap: 5px;
+}
+
+.disk {
+  height: 22px;
+  background: #f472b6;
+  border-radius: 5px;
+}

@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Data Structures Visualizer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<header>
+  <h1>Data Structures Visualizer</h1>
+  <p>HTML + CSS + JavaScript</p>
+</header>
+
+<nav id="menu">
+  <button class="tab active" data-target="stack">1. Stack</button>
+  <button class="tab" data-target="queue">2. Queue</button>
+  <button class="tab" data-target="hanoi">3. Tower of Hanoi</button>
+  <button class="tab" data-target="dll">4. Doubly Linked List</button>
+  <button class="tab" data-target="sll">5. Singly Linked List</button>
+  <button class="tab" data-target="sparse">6. Sparse Matrix</button>
+  <button class="tab" data-target="csll">7. Circular Singly Linked List</button>
+  <button class="tab" data-target="traversal">8. Traversal</button>
+  <button class="tab" data-target="binary">9. Binary Tree</button>
+  <button class="tab" data-target="bst">10. Binary Search Tree</button>
+  <button class="tab" data-target="avl">11. AVL Tree</button>
+</nav>
+
+<main>
+
+  <!-- 1 STACK -->
+  <section id="stack" class="panel active">
+    <h2>Stack</h2>
+    <div class="controls">
+      <input id="stackValue" type="number" placeholder="Value" />
+      <button onclick="stackPush()">Push</button>
+      <button onclick="stackPop()">Pop</button>
+      <button onclick="stackPeek()">Peek</button>
+      <button onclick="stackSearch()">Search</button>
+      <button onclick="stackClear()">Clear</button>
+    </div>
+    <p id="stackMsg" class="message"></p>
+    <div id="stackView" class="stack-view"></div>
+  </section>
+
+  <!-- 2 QUEUE -->
+  <section id="queue" class="panel">
+    <h2>Queue</h2>
+    <div class="controls">
+      <input id="queueValue" type="number" placeholder="Value" />
+      <button onclick="queueInsertEnd()">Insert at End</button>
+      <button onclick="queueInsertBegin()">Insert at Beginning</button>
+      <button onclick="queueDeleteBegin()">Delete at Beginning</button>
+      <button onclick="queueSearch()">Search</button>
+      <button onclick="queueClear()">Clear</button>
+    </div>
+    <p id="queueMsg" class="message"></p>
+    <div id="queueView" class="row-view"></div>
+  </section>
+
+  <!-- 3 TOWER OF HANOI -->
+  <section id="hanoi" class="panel">
+    <h2>Tower of Hanoi</h2>
+    <div class="controls">
+      <label>Maximum disks:
+        <input id="hanoiSize" type="number" min="1" max="8" value="3" />
+      </label>
+      <button onclick="startHanoi()">Start</button>
+      <button onclick="hanoiNext()">Next Move</button>
+      <button onclick="hanoiReset()">Reset</button>
+    </div>
+    <p id="hanoiMsg" class="message"></p>
+    <div id="hanoiView" class="hanoi-view"></div>
+  </section>
+
+  <!-- 4 DOUBLY LINKED LIST -->
+  <section id="dll" class="panel">
+    <h2>Doubly Linked List</h2>
+    <div class="controls">
+      <input id="dllValue" type="number" placeholder="Value" />
+      <button onclick="dllInsertBegin()">Insert Beginning</button>
+      <button onclick="dllInsertEnd()">Insert End</button>
+      <button onclick="dllDeleteBegin()">Delete Beginning</button>
+      <button onclick="dllDeleteEnd()">Delete End</button>
+      <button onclick="dllSearch()">Search</button>
+      <button onclick="dllClear()">Clear</button>
+    </div>
+    <p id="dllMsg" class="message"></p>
+    <div id="dllView" class="row-view"></div>
+  </section>
+
+  <!-- 5 SINGLY LINKED LIST -->
+  <section id="sll" class="panel">
+    <h2>Singly Linked List</h2>
+    <div class="controls">
+      <input id="sllValue" type="number" placeholder="Value" />
+      <button onclick="sllEnqueue()">Enqueue</button>
+      <button onclick="sllDequeue()">Dequeue</button>
+      <button onclick="sllSearch()">Search Position</button>
+      <button onclick="sllClear()">Clear</button>
+    </div>
+    <p id="sllMsg" class="message"></p>
+    <div id="sllView" class="row-view"></div>
+  </section>
+
+  <!-- 6 SPARSE MATRIX -->
+  <section id="sparse" class="panel">
+    <h2>Sparse Matrix</h2>
+    <div class="controls">
+      <input id="sparseRow" type="number" placeholder="Row" min="0" />
+      <input id="sparseCol" type="number" placeholder="Column" min="0" />
+      <input id="sparseValue" type="number" placeholder="Value" />
+      <button onclick="sparseInsert()">Insert / Update</button>
+      <button onclick="sparseDisplay()">Display</button>
+      <button onclick="sparseClear()">Clear</button>
+    </div>
+    <p id="sparseMsg" class="message"></p>
+    <div id="sparseView" class="matrix-view"></div>
+  </section>
+
+  <!-- 7 CIRCULAR SINGLY LINKED LIST -->
+  <section id="csll" class="panel">
+    <h2>Circular Singly Linked List</h2>
+    <div class="controls">
+      <input id="csllValue" type="number" placeholder="Value" />
+      <button onclick="csllEnqueue()">Enqueue</button>
+      <button onclick="csllDequeue()">Dequeue</button>
+      <button onclick="csllSearch()">Search Position</button>
+      <button onclick="csllClear()">Clear</button>
+    </div>
+    <p id="csllMsg" class="message"></p>
+    <div id="csllView" class="row-view"></div>
+  </section>
+
+  <!-- 8 TRAVERSAL -->
+  <section id="traversal" class="panel">
+    <h2>Array Traversal</h2>
+    <div class="controls">
+      <input id="traversalInput" placeholder="Enter comma-separated values" />
+      <button onclick="traversalStart()">Traverse</button>
+      <button onclick="traversalClear()">Clear</button>
+    </div>
+    <p id="traversalMsg" class="message"></p>
+    <div id="traversalView" class="row-view"></div>
+  </section>
+
+  <!-- 9 BINARY TREE -->
+  <section id="binary" class="panel">
+    <h2>Binary Tree</h2>
+    <div class="controls">
+      <input id="binaryValue" type="number" placeholder="Value" />
+      <button onclick="binaryInsert()">Insert</button>
+      <button onclick="binaryTraverse('inorder')">Inorder</button>
+      <button onclick="binaryTraverse('preorder')">Preorder</button>
+      <button onclick="binaryTraverse('postorder')">Postorder</button>
+      <button onclick="binarySearch()">Search</button>
+      <button onclick="binaryClear()">Clear</button>
+    </div>
+    <p id="binaryMsg" class="message"></p>
+    <div id="binaryView" class="tree-view"></div>
+  </section>
+
+  <!-- 10 BST -->
+  <section id="bst" class="panel">
+    <h2>Binary Search Tree</h2>
+    <div class="controls">
+      <input id="bstValue" type="number" placeholder="Value" />
+      <button onclick="bstInsert()">Insert</button>
+      <button onclick="bstSearch()">Search</button>
+      <button onclick="bstDelete()">Delete</button>
+      <button onclick="bstInorder()">Inorder</button>
+      <button onclick="bstClear()">Clear</button>
+    </div>
+    <p id="bstMsg" class="message"></p>
+    <div id="bstView" class="tree-view"></div>
+  </section>
+
+  <!-- 11 AVL TREE -->
+  <section id="avl" class="panel">
+    <h2>AVL Tree</h2>
+    <div class="controls">
+      <input id="avlValue" type="number" placeholder="Value" />
+      <button onclick="avlInsert()">Insert</button>
+      <button onclick="avlSearch()">Search</button>
+      <button onclick="avlDelete()">Delete</button>
+      <button onclick="avlInorder()">Inorder</button>
+      <button onclick="avlClear()">Clear</button>
+    </div>
+    <p id="avlMsg" class="message"></p>
+    <div id="avlView" class="tree-view"></div>
+  </section>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
